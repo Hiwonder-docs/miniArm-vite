@@ -1,0 +1,13 @@
+import { _ as _export_sfc, o as openBlock, c as createElementBlock, ah as createStaticVNode } from "./chunks/framework.C0P8zR4Q.js";
+const __pageData = JSON.parse('{"title":"Appendix","description":"","frontmatter":{},"headers":[],"relativePath":"docs/resources_download.md","filePath":"docs/resources_download.md"}');
+const _sfc_main = { name: "docs/resources_download.md" };
+function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
+  return openBlock(), createElementBlock("div", null, [..._cache[0] || (_cache[0] = [
+    createStaticVNode('<h1 id="appendix" tabindex="-1">Appendix <a class="header-anchor" href="#appendix" aria-label="Permalink to &quot;Appendix&quot;">​</a></h1><ul><li><p>Arduino IDE Installation Package : <a href="https://drive.google.com/drive/folders/1L0oDe6uAvkiWgZLOXh2G2ArpgOHpIvWh?usp=sharing" target="_blank" rel="noreferrer">Arduino IDE Installation Package.rar</a></p></li><li><p>APP Installation Pack (Android) ：<a href="https://play.google.com/store/apps/details?id=com.Wonder.bot" target="_blank" rel="noreferrer">Wonderbot</a></p></li><li><p>APP Installation Pack (iOS) ：<a href="https://apps.apple.com/us/app/wonderbot-robot/id1519146341" target="_blank" rel="noreferrer">Wonderbot</a></p></li><li><p>Program Collection : <a href="https://drive.google.com/drive/folders/1aEJ392yAgLdUnDlRS8L6O7ydG-VlKp23?usp=sharing" target="_blank" rel="noreferrer">miniArm.zip</a></p></li><li><p>Firmware Flashing Tools : <a href="https://drive.google.com/drive/folders/1iDdatjYswiquF1eNqKYVFBq68VrKZV_U?usp=sharing" target="_blank" rel="noreferrer">ESP32S3_Flash_Download_V2.0.zip</a></p></li><li><p>Serial Port Utility : <a href="https://drive.google.com/drive/folders/1HO5ttNryusZO6W0_7oEk6Nc61kw7Ji45?usp=sharing" target="_blank" rel="noreferrer">serial_port_utility_latest.exe</a></p></li><li><p>ch34x Driv (Windows Environment) : <a href="https://drive.google.com/drive/folders/1CJBYFEaHWPLZ6eSSgGjHhziZFMqmF-mv?usp=sharing" target="_blank" rel="noreferrer">CH341SER.EXE</a></p></li><li><p>Color Threshold Ajusment Tool : <a href="https://drive.google.com/drive/folders/1ZB0tp5rDfWv8_Wfxkq9FFpimePO4lii0?usp=sharing" target="_blank" rel="noreferrer">HSV</a></p></li></ul>', 2)
+  ])]);
+}
+const resources_download = /* @__PURE__ */ _export_sfc(_sfc_main, [["render", _sfc_render]]);
+export {
+  __pageData,
+  resources_download as default
+};

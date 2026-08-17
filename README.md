@@ -24,10 +24,10 @@ The production files are generated in `docs/.vitepress/dist/`.
 
 The workflow in `.github/workflows/deploy-docs.yml` builds the site and
 publishes it to the `gh-pages` branch whenever `main` is pushed. For a repository named
-`miniarm-vite`, the initial GitHub Pages URL is:
+`miniArm-vite`, the initial GitHub Pages URL is:
 
 ```text
-https://GITHUB-USERNAME.github.io/miniarm-vite/projects/miniArm/en/latest/
+https://GITHUB-USERNAME.github.io/miniArm-vite/projects/miniArm/en/latest/
 ```
 
 After the workflow creates the `gh-pages` branch, open **Settings > Pages**,

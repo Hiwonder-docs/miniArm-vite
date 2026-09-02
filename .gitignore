@@ -1,8 +1,7 @@
 node_modules/
-docs/.vitepress/dist/
-docs/.vitepress/.temp/
-docs/.vitepress/cache/
-.claude/
+/docs/
+/scripts/
+/.github/
 *.log
 .DS_Store
 Thumbs.db
